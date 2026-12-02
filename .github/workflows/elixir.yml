@@ -15,6 +15,8 @@ jobs:
     - name: Display openssl&libssl-dev versions
       run: dpkg -l openssl libssl-dev | grep '^ii' | cut -c5-
     - uses: actions/checkout@v2
+      with:
+        persist-credentials: false
     - name: Setup elixir
       uses: actions/setup-elixir@v1
       with:
